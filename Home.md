@@ -1,7 +1,63 @@
-[Cómo instalar node.js en windows/linux/mac?](/articulo/como-instalar-nodejs-en-windows-linux-mac)
-=================================
+#**Instalando y configurando Node.JS**
 
-[nodejs.org](http://nodejs.org/) reconoce de forma automática nuestro sistema operativo y en el boton "Install" sirve como enlace para descargar la versión más reciente para tu sistema operativo.
+<p align="center">
+<img src="http://l4c.me/fullsize/nodejs-1331208992.png" title="Node.JS" width="400" height="250">
+</p>
+
+[Node.JS](http://es.wikipedia.org/wiki/Node.js) es un entorno de programación en la capa del servidor basado en el lenguaje de programación ECMAScript, asíncrono, con I/O de datos en una arquitectura orientada a eventos y basado en el motor V8 de Google.
+
+Tiene un "repositorio" de paquetes o frameworks que puedes utilizar mientras desarrollas. Se encuentran como NodePackageManager(NPM).
+
+Pasamos a la instalación en los diferentes entornos: 
+* Linux 
+* En la Nube (Cloud 9 Ide)
+
+##**Linux**
+
+Voy a ir sobre los pasos con Ubuntu pero no deberías tener problema con otra distribución.
+En linux la forma de tener NodeJS es bajando el source (de la version que mas nos guste), compilarlo, e instalarlo.
+
+Para descargarlo se puede hacer de varias opciones, yendo a la página y descargando el node-v0.X.tar.gz, o podemos usar git haciendo un clone del source. Si quieren elejir y tirar un cURL (o descargar) una version en particular pueden verlo en Distribuciones de Node
+
+Después de tener el tar.gz vamos a hacer los pasos de descomprimir, crear una carpeta, configurar el paquete, compilarlo e instalarlo:
+
+Abrimos el terminal, nos posicionamos donde tenemos el .tar.gz y hacemos lo siguiente:
+
+- See more at: http://fernetjs.com/2011/12/configurando-nodejs/#disqus_thread
+
+
+##**Windows**
+
+Descargamos el instalador de la página oficial de NodeJS. 
+Abrimos la consola (cmd.exe) y probamos la versión de Node.JS instalada:
+
+``` 
+> node -v
+```
+
+Ahora probaremos algo de javascript:
+``` 
+> node
+> var prueba = "Hola Node.JS"; 
+> console.log(prueba);
+```
+
+listo!, ya lo tenemos instalado.
+
+
+, node instalado en windows. Para lo que respecta NPM, ya lo tenemos, vamos a ver la version:
+
+01
+npm -v
+Eso es todo, ya tenemos node y npm instalado para empezar a codear. Si queremos instalar paquetes del NPM:
+
+01
+npm install [paquete]
+Se van a instalar con sus dependencias solito.
+
+- See more at: http://fernetjs.com/2011/12/configurando-nodejs/#disqus_thread
+
+ reconoce de forma automática nuestro sistema operativo y en el boton "Install" sirve como enlace para descargar la versión más reciente para tu sistema operativo.
 
 ![Instalar node.js](http://i.imgur.com/eqQBl4n.png)
 
